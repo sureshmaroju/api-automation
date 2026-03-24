@@ -1,0 +1,29 @@
+# Maven build output
+/target/
+
+# Logs
+/logs/
+*.log
+
+# IDE files
+/.classpath
+/.project
+/.settings/
+/.idea/
+*.iml
+
+# VS Code
+/.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test reports
+target/allure-results/
+target/allure-report/
+target/cucumber-reports/
+
+# Environment and local overrides
+.env
+.env.*
